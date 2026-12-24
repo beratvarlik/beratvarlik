@@ -40,7 +40,7 @@ You can see what we're up to at [comuyazilimgelistirme.com](https://comuyazilimg
 
 ## 📫 Get in touch
 
-You can find me on [LinkedIn](https://www.linkedin.com/in/berat-varl%C4%B1k-126819333/).## Hi there 👋
+You can find me on [LinkedIn](https://www.linkedin.com/in/berat-varl%C4%B1k-126819333/).
 
 <!--
 **beratvarlik/beratvarlik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
